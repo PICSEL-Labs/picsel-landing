@@ -7,8 +7,8 @@ const FORM_URL =
   'https://docs.google.com/forms/d/e/1FAIpQLSeOS7QXWvUK8rH0vhHy8xt2Nz3FFWjuSs10sSscdo1i_SfBSg/viewform';
 
 // Answers copied from the file: HOME_FAQ "A" variant 4219:11246 and the FAQ page's Dropdown Tab_1 / Tab_3 items.
-// The last question has no answer anywhere in the file, so its row stays closed.
-const FAQS: { q: string; a?: ReactNode }[] = [
+// The last answer isn't in Figma; the team sent it separately.
+const FAQS: { q: string; a: ReactNode }[] = [
   {
     q: '픽셀에서 탐색과 기록이 가능한 포토부스 브랜드는 어떤 것들이 있나요?',
     a: (
@@ -103,7 +103,39 @@ const FAQS: { q: string; a?: ReactNode }[] = [
       </>
     ),
   },
-  { q: '찍은 네컷사진은 어떻게 가져오나요?' },
+  {
+    q: '찍은 네컷사진은 어떻게 가져오나요?',
+    a: (
+      <>
+        찍은 네컷사진은 <b>QR 업로드</b>와 <b>사진 업로드</b>, 두 가지 방법으로
+        픽셀에 보관할 수 있어요!{' '}
+        <span role="img" aria-label="웃는 얼굴">
+          😊
+        </span>
+        <br />
+        <br />
+        <b>1. QR 업로드</b>
+        <br />
+        네컷사진에 있는 QR코드를 스캔해 주세요. 연결된 링크에서 사진을 앨범에
+        저장한 뒤, 픽셀로 돌아와 [다음] 버튼을 누르고 저장한 사진을 선택해
+        주세요.
+        <br />
+        <br />
+        <b>2. 사진 업로드</b>
+        <br />
+        이미 앨범에 저장된 네컷사진이 있다면, QR 스캔 화면의 [앨범에서 업로드]
+        버튼을 누르거나 내 픽셀·픽셀북 화면의 [+] 버튼을 눌러 갤러리 아이콘을
+        선택해 주세요.
+        <br />
+        <br />
+        촬영 날짜와 장소, 함께 남기고 싶은 메모까지 추가해 소중한 순간을 픽셀에
+        기록해 보세요!{' '}
+        <span role="img" aria-label="반짝임">
+          ✨
+        </span>
+      </>
+    ),
+  },
 ];
 
 export default function FaqSection() {
@@ -139,10 +171,9 @@ export default function FaqSection() {
               }>
               <button
                 type="button"
-                disabled={!f.a}
-                aria-expanded={f.a ? isOpen : undefined}
+                aria-expanded={isOpen}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="flex w-full cursor-pointer items-center gap-6 px-6 py-4 text-left disabled:cursor-default md:items-start md:px-10 md:py-6 lg:px-20 lg:py-8">
+                className="flex w-full cursor-pointer items-center gap-6 px-6 py-4 text-left md:items-start md:px-10 md:py-6 lg:px-20 lg:py-8">
                 <span
                   className={`flex-1 text-sm leading-[1.4] font-bold md:truncate md:text-xl ${isOpen ? 'text-brand' : 'text-white'}`}>
                   {f.q}

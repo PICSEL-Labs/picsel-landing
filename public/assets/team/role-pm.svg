@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#236;&#167;&#129;&#235;&#172;&#180; &#236;&#149;&#132;&#236;&#157;&#180;&#236;&#189;&#152;">
+<g id="Group 1000001556">
+<g id="Group 1000001554">
+<g id="Union">
+</g>
+</g>
+<circle id="Ellipse 1608" cx="24.157" cy="24.0008" r="15.5712" stroke-width="2.4576" stroke="#FF6C9A"/>
+</g>
+<g id="Star 1">
+<path d="M16 24L21.8504 21.8504L24 16L26.1496 21.8504L32 24L26.1496 26.1496L24 32L21.8504 26.1496L16 24Z" fill="#FB437D"/>
+<mask id="stroke0_0_214" maskUnits="userSpaceOnUse" x="15" y="15" width="18" height="18" fill="black">
+<rect fill="white" x="15" y="15" width="18" height="18"/>
+<path d="M16 24L21.8504 21.8504L24 16L26.1496 21.8504L32 24L26.1496 26.1496L24 32L21.8504 26.1496L16 24Z"/>
+</mask>
+<path d="M16 24L21.8504 21.8504L24 16L26.1496 21.8504L32 24L26.1496 26.1496L24 32L21.8504 26.1496L16 24Z" stroke-width="0.4096" stroke-linejoin="round" stroke="#FB437D" mask="url(#stroke0_0_214)"/>
+</g>
+<circle id="Ellipse 1609" cx="24" cy="12" r="1" fill="#FF6C9A"/>
+<circle id="Ellipse 1610" cx="36" cy="24" r="1" fill="#FF6C9A"/>
+<circle id="Ellipse 1611" cx="13" cy="24" r="1" fill="#FF6C9A"/>
+<circle id="Ellipse 1612" cx="24" cy="36" r="1" fill="#FF6C9A"/>
+</g>
+</svg>

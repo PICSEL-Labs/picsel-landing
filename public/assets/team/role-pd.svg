@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#236;&#167;&#129;&#235;&#172;&#180; &#236;&#149;&#132;&#236;&#157;&#180;&#236;&#189;&#152;">
+<g id="Star 1">
+<path d="M14 16L13.1939 13.8061L11 13L13.1939 12.1939L14 10L14.8061 12.1939L17 13L14.8061 13.8061L14 16Z" fill="#FB437D"/>
+<mask id="stroke0_0_162" maskUnits="userSpaceOnUse" x="10" y="9" width="8" height="8" fill="black">
+<rect fill="white" x="10" y="9" width="8" height="8"/>
+<path d="M14 16L13.1939 13.8061L11 13L13.1939 12.1939L14 10L14.8061 12.1939L17 13L14.8061 13.8061L14 16Z"/>
+</mask>
+<path d="M14 16L13.1939 13.8061L11 13L13.1939 12.1939L14 10L14.8061 12.1939L17 13L14.8061 13.8061L14 16Z" stroke-width="0.4096" stroke-linejoin="round" stroke="#FB437D" mask="url(#stroke0_0_162)"/>
+</g>
+<g id="Group 1000001555">
+<path id="Union" d="M15.7668 15.1189L35.7641 28.6159L25.1614 29.3949L25.1518 29.3802L20.2403 38.8094L15.7572 15.1042L15.7668 15.1189Z" fill="#FF6C9A"/>
+</g>
+</g>
+</svg>

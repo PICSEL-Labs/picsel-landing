@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="38.8023" height="18.3426" viewBox="0 0 38.8023 18.3426" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000001557">
+<g id="Group 1000001549">
+<path id="Vector 75" d="M12.4012 1.1713L2.40117 9.1713L12.4012 17.1713" stroke-width="3" stroke="#FF6C9A"/>
+<path id="Vector 76" d="M26.4012 1.1713L36.4012 9.1713L26.4012 17.1713" stroke-width="3" stroke="#FF6C9A"/>
+</g>
+<g id="Star 1">
+<path d="M15.4012 9.1713L18.3264 8.0965L19.4012 5.1713L20.476 8.0965L23.4012 9.1713L20.476 10.2461L19.4012 13.1713L18.3264 10.2461L15.4012 9.1713Z" fill="#FB437D"/>
+<mask id="stroke0_0_178" maskUnits="userSpaceOnUse" x="14.4012" y="4.1713" width="10" height="10" fill="black">
+<rect fill="white" x="14.4012" y="4.1713" width="10" height="10"/>
+<path d="M15.4012 9.1713L18.3264 8.0965L19.4012 5.1713L20.476 8.0965L23.4012 9.1713L20.476 10.2461L19.4012 13.1713L18.3264 10.2461L15.4012 9.1713Z"/>
+</mask>
+<path d="M15.4012 9.1713L18.3264 8.0965L19.4012 5.1713L20.476 8.0965L23.4012 9.1713L20.476 10.2461L19.4012 13.1713L18.3264 10.2461L15.4012 9.1713Z" stroke-width="0.4096" stroke-linejoin="round" stroke="#FB437D" mask="url(#stroke0_0_178)"/>
+</g>
+</g>
+</svg>

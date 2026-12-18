@@ -1,0 +1,28 @@
+name: release-summary
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]                         # develop → main 병합(배포) 때만
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  summary:
+    if: github.event.pull_request.merged && github.event.pull_request.head.ref == 'develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: .github/scripts
+      - uses: actions/github-script@v8
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATA_SOURCE_ID: 408852c7-7f20-806b-932b-000b5b6c7f52   # 팀 Tasks DB
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        with:
+          script: |
+            const { releaseSummary } = await import(`${process.env.GITHUB_WORKSPACE}/.github/scripts/notion.mjs`);
+            await releaseSummary({ github, context, core });

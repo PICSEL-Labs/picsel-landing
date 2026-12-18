@@ -103,7 +103,7 @@ export default function PhotoboothExplore() {
                 <br className="md:max-lg:hidden" /> 필터링해서 바로 확인해요
               </h3>
               <p className={BODY_CLASS}>
-                포토부스 브랜드를 하나하나 검색할 필요없이
+                포토부스 브랜드를 하나하나 검색할 필요 없이
                 <br className="max-md:hidden" /> 좋아하는 브랜드를 골라서 찾아볼
                 수 있어요
               </p>
@@ -130,7 +130,7 @@ export default function PhotoboothExplore() {
               한눈에 확인해요
             </h3>
             <p className={BODY_CLASS}>
-              좋아하는 브랜드를 매번 검색할 필요없이
+              좋아하는 브랜드를 매번 검색할 필요 없이
               <br className="max-md:hidden" /> 찜한 브랜드에 저장해서 쉽고
               편하게 찾아갈 수 있어요
             </p>

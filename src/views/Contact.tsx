@@ -137,7 +137,7 @@ export default function Contact() {
           <a href="mailto:picsel.team@gmail.com" className="underline">
             picsel.team@gmail.com
           </a>{' '}
-          으로 언제든지 문의주세요.
+          으로 언제든지 문의해주세요.
           <br />
           확인 후 빠르게 답변드리겠습니다.
           <br />

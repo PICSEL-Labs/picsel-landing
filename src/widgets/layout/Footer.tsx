@@ -1,3 +1,5 @@
+import { PRIVACY_URL, TERMS_URL } from '@/shared/constants/links';
+
 interface FooterProps {
   isDark?: boolean;
 }
@@ -14,11 +16,18 @@ export default function Footer({ isDark = false }: FooterProps) {
       <div className="mx-auto flex max-w-[1080px] flex-col gap-6 md:gap-0">
         <div
           className={`flex gap-4 border-t pt-4 text-sm font-bold md:justify-end md:gap-6 md:text-base ${isDark ? 'border-text-high text-text-low' : 'border-line text-text-high'}`}>
-          {/* No targets in the design yet */}
-          <a href="#" className="px-2 py-3 leading-[1.5]">
+          <a
+            href={TERMS_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="px-2 py-3 leading-[1.5]">
             서비스 이용약관
           </a>
-          <a href="#" className="px-2 py-3 leading-[1.5]">
+          <a
+            href={PRIVACY_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="px-2 py-3 leading-[1.5]">
             개인정보 처리방침
           </a>
         </div>

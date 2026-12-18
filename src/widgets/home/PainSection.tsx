@@ -144,7 +144,7 @@ export default function PainSection() {
       <p className="pt-6 text-sm leading-[1.5] font-bold text-white md:pt-0 md:text-xl">
         사진은 남겼지만 어디 있는지 몰라 다시 찾지 못하고,{' '}
         <br className="md:hidden" />
-        정리되지 않은 기록은 결국 꺼내보지 않게 돼죠
+        정리되지 않은 기록은 결국 꺼내보지 않게 되죠
       </p>
     </section>
   );

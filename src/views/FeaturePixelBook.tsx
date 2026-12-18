@@ -134,7 +134,7 @@ export default function FeaturePixelBook() {
                     'pb-note-diary-md.webp',
                     'pb-note-diary-lg.webp',
                   ]}
-                  alt="이 날의 기억을 글로 남겨 추억해보세요!"
+                  alt="이날의 기억을 글로 남겨 추억해보세요!"
                   className="top-[519px] left-[216.5px] w-[72px] md:top-[682px] md:left-[339px] md:w-[188px] lg:top-[674px] lg:left-[319.9px] lg:w-[296.5px]"
                 />
                 <img
